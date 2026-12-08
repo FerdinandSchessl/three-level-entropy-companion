@@ -1,0 +1,7 @@
+name = "ThreeLevelEntropy"
+version = "1.0.0"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "7f14c9709869e0314c06df65e99d65da6e38ca69"
